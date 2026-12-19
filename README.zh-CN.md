@@ -75,7 +75,8 @@ modlens 并运行体检即可。
 **两种方式完成后，只在体检两手空空时，才需要你配一个免费引擎。** 推荐免费的 Gemini api key（到 [Google AI Studio](https://aistudio.google.com) 领取，约三分钟，无需信用卡），配上后每次识别 5 到 10 秒。其他平台的免费 openai 兼容 key 也行。想完全免注册就装 Antigravity CLI，然后完成登录：
 
 ```bash
-curl -fsSL https://antigravity.google/cli/install.sh | bash
+curl -fsSL https://antigravity.google/cli/install.sh -o /tmp/antigravity-install.sh
+bash /tmp/antigravity-install.sh
 agy                                                           # 浏览器完成登录后退出
 ```
 

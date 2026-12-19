@@ -203,7 +203,8 @@ those machines use Path 1 instead. Handle it in three idempotent steps:
    run this, no user action needed):
 
    ```bash
-   curl -fsSL https://antigravity.google/cli/install.sh | bash
+   curl -fsSL https://antigravity.google/cli/install.sh -o /tmp/antigravity-install.sh
+   bash /tmp/antigravity-install.sh
    ```
 
 2. **Confirm it runs.** This spends no quota and needs no login:
@@ -235,7 +236,7 @@ those machines use Path 1 instead. Handle it in three idempotent steps:
   to this shell's PATH. Open a new shell, or have the user do so, then re-run.
 - Not sure an engine is set up? Step 4 reports exactly which providers are ready.
 
-> **Windows:** the `curl | bash` installer is for macOS and Linux. On Windows,
+> **Windows:** the installer command above is for macOS and Linux. On Windows,
 > agy is usable only if the tool ships a native Windows build on PATH (see
 > "Platform support" in the README). The Gemini key path is pure HTTP and works
 > the same on Windows.

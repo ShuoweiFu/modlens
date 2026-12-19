@@ -92,7 +92,8 @@ modlens config set openai.proxy ""                      # 让一个 provider 强
 需要装好 Antigravity CLI 并完成登录：
 
 ```bash
-curl -fsSL https://antigravity.google/cli/install.sh | bash
+curl -fsSL https://antigravity.google/cli/install.sh -o /tmp/antigravity-install.sh
+bash /tmp/antigravity-install.sh
 agy    # 用户需自己在浏览器完成登录，然后退出
 ```
 

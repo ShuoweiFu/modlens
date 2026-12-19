@@ -92,7 +92,8 @@ Hand-editing is fine (keep the file valid JSON and its permissions 0600). `modle
 Needs Antigravity CLI installed and signed in:
 
 ```bash
-curl -fsSL https://antigravity.google/cli/install.sh | bash
+curl -fsSL https://antigravity.google/cli/install.sh -o /tmp/antigravity-install.sh
+bash /tmp/antigravity-install.sh
 agy    # user must complete browser sign-in themselves, then exit
 ```
 
